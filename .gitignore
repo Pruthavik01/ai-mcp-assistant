@@ -1,0 +1,6 @@
+.env
+node_modules
+
+# Keep the folder, ignore everything inside it
+mcp-server/files/*
+!mcp-server/files/.gitkeep
